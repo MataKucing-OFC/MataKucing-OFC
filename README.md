@@ -1,5 +1,5 @@
 ### This is Nemesis
-<img align="right" alt="img" src="https://raw.githubusercontent.com/MataKucing-OFC/MataKucing-OFC/main/t.png" width="50%" height="auto" />
+<img align="right" alt="img" src="https://raw.githubusercontent.com/MataKucing-OFC/MataKucing-OFC/refs/heads/main/nemesis.jpg" width="50%" height="auto" />
 
 
 ### Things I am currently working on: 
@@ -15,7 +15,7 @@
 
 #### Programming languages and tools: 
 <p>
-	<img width="50%" align="right" src="https://github-readme-stats.vercel.app/api?username=MataKucing-OFC&&show_icons=true&theme=radical" />
+	
 
 <code><img width="10%" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg"></code>
 <code><img width="10%" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code>
