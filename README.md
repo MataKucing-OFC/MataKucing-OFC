@@ -1,3 +1,9 @@
+###
+
+<h1 data-importer="text" align="center">Trust Nobody!</h1>
+
+###
+
 <div data-importer="image" align="center">
   <img data-importer="image" height="150" src="https://raw.githubusercontent.com/MataKucing-OFC/ShellBackDoor/refs/heads/main/ss/eyehell.gif"  />
 </div>
@@ -16,12 +22,9 @@
 ###
 
 <div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://count.getloli.com/@:MataKucing-OFC?theme=gelbooru&padding=7&scale=1&align=top&pixelated=1&darkmode=auto"  />
+  <img data-importer="profile-views" src="https://count.getloli.com/@MataKucing-OFC?theme=booru-qualityhentais&padding=1&offset=0&align=top&scale=1.4&pixelated=1&darkmode=auto&prefix=2543"  />
 </div>
 
-###
-
-<h1 data-importer="text" align="center">Trust Nobody!</h1>
 
 ###
 
